@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDP_1IOtjhX4Xj5XauNKpcX3W5aTLrVQN8</string>
+	<key>GCM_SENDER_ID</key>
+	<string>385384096059</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.studyflow.studyflowAi</string>
+	<key>PROJECT_ID</key>
+	<string>studyflow-ai-deeplink</string>
+	<key>STORAGE_BUCKET</key>
+	<string>studyflow-ai-deeplink.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:385384096059:ios:ca4c8456361d4d04efd71e</string>
+</dict>
+</plist>
